@@ -41,7 +41,7 @@ No additional information is available
 | ------------- | ----------------- |  ------------------ | -------------   |
 | December 2010   | 6.x, 7.0.x, 7.2.x   | V1.0   | Infosys, SITA, DSM   |
 | September 2016   | 7.3.x, 8.x   | V1.1   | Current version   |
-  
+
 # 3. Prerequisites and Installation
 
 # 3.1 Prerequisites
