@@ -32,18 +32,19 @@ The application boundary has jBPM (Java Business Process Model) workflow engine 
 The following table gives list of CAST AIP configuration where Extension has been implemented: 
 
 |CAST AIP Release   | Has previously worked |  In version of Extension |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| 7.3.x Where X>=7.3.6  | Yes   | Current version (V1.1)   |
-| 8.x   | Yes   | Current version (V1.1)   |
-| Quality Rules   | No   | 
+| ----------------- | --------------------- |  ----------------------- |
+| 7.3.x Where X>=7.3.6  | Yes               | Current version (V1.1)   |
+| 8.x               | Yes                   | Current version (V1.1)   |
+| Quality Rules     | No                    |                          |
+| Technical sizes   | Yes                   |                          | 
 
 ## 2.2 Other Technology Compatibility
 No additional information is available
 
-|Date   | CAST Version |  Extension Version | Key Notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| December 2010   | 6.x, 7.0.x, 7.2.x   | V1.0   |    |
-| September 2016   | 7.3.x, 8.x   | V1.1   | Current version   |
+|Date             | CAST Version      |  Extension Version  | Key Notes       |
+| -------------   | ----------------- |  ------------------ | -------------   |
+| December 2010   | 6.x, 7.0.x, 7.2.x | V1.0                |                 |
+| September 2016  | 7.3.x, 8.x        | V1.1                | Current version |
 
 # 3. Prerequisites and Installation
 
@@ -90,7 +91,7 @@ In case of UA/UI, the Extension is extending technology coverage for CAST opera
 The source code for jBPM process definition need to be delivered with the following file extensions : (note that it is often delivered within the Java source code)
 
 * Source code type: Process Definition file
-* Required extension: *.xml
+* Required extension: *.xml     (can be extended to .bpmn fil extension, Work in progress)
 * Mandatory/Optional: Mandatory
 * comments: this is an XML format, with a specific XML schema
 
