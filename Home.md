@@ -23,7 +23,7 @@ The application boundary has jBPM (Java Business Process Model) workflow engine 
 * Techno type: Workflow
 * KD: Yes
 * FP count: Yes
-* Sizing: No
+* Sizing: Yes
 * Quality: No
 
 # 2. Compatibility
